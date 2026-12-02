@@ -30,7 +30,7 @@ news:
   items:
     - date: "December 2026"
       icon: "calendar"
-      title: "Workshop reception sponsored by Horizon3"
+      title: 'Workshop reception sponsored by <a href="https://horizon3.ai/">Horizon3</a>'
       body: "Join us for a reception after the workshop on Monday, December 7, 2026, from 5:45–8:00 PM PST. Light food and beverages will be served."
     - date: "October 2026"
       icon: "microphone"
@@ -280,7 +280,7 @@ schedule:
       speaker: "Workshop organizers"
     - time: "17:45–20:00"
       type: "Reception"
-      title: "Workshop reception sponsored by Horizon3"
+      title: 'Workshop reception sponsored by <a href="https://horizon3.ai/">Horizon3</a>'
       description: "Light food and beverages will be served."
 
 cfp:
