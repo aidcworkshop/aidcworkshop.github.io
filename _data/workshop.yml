@@ -96,7 +96,7 @@ schedule:
     - time: "09:30–10:00"
       type: "Paper Session"
       title: "S1: Operational Security Agents: Detection, Response, and Control"
-      chair: "TBD"
+      chair: "Jack Moody"
       presentations:
         - time: "09:30–09:42"
           type: "Regular paper"
@@ -116,7 +116,7 @@ schedule:
     - time: "10:30–11:18"
       type: "Paper Session"
       title: "S2: Agent Authorization, Trust Boundaries, and Human Oversight"
-      chair: "TBD"
+      chair: "Tim Pappa"
       presentations:
         - time: "10:30–10:42"
           type: "Regular paper"
@@ -141,7 +141,7 @@ schedule:
     - time: "11:18–12:00"
       type: "Paper Session"
       title: "S3: Attacks on Agent Inputs, Skills, and Tools"
-      chair: "TBD"
+      chair: "Emre Süren"
       presentations:
         - time: "11:18–11:30"
           type: "Regular paper"
@@ -169,7 +169,7 @@ schedule:
     - time: "13:45–15:00"
       type: "Paper Session"
       title: "S4: Evaluation, Evidence, and Accountability in Agentic Security"
-      chair: "TBD"
+      chair: "Jonathan Gregory"
       presentations:
         - time: "13:45–13:57"
           type: "Regular paper"
@@ -209,7 +209,7 @@ schedule:
     - time: "15:30–16:10"
       type: "Lightning Talks"
       title: "Lightning Talks"
-      chair: "TBD"
+      chair: "Filipo Sharevski"
       presentations:
         - time: "15:30–15:35"
           title: "The Security of Skipping: When Should an Autonomous Defender Re-Verify?"
@@ -235,7 +235,7 @@ schedule:
     - time: "16:10–17:00"
       type: "Paper Session"
       title: "S5: Adversarial Behavior and Multi-Agent Security"
-      chair: "TBD"
+      chair: "Shaswata Mitra"
       presentations:
         - time: "16:10–16:22"
           type: "Regular paper"
@@ -260,7 +260,7 @@ schedule:
     - time: "17:00–17:20"
       type: "Paper Session"
       title: "S6: Automated Security Analysis, Testing, and Auditing"
-      chair: "TBD"
+      chair: "Miguel Guirao"
       presentations:
         - time: "17:00–17:08"
           type: "Short position paper"
