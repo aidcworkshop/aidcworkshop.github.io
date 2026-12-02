@@ -146,6 +146,9 @@ layout: default
             <div>
               <p class="program-item__type">{{ item.type }}</p>
               <h3>{{ item.title }}</h3>
+              {% if item.description %}
+                <p class="program-item__description">{{ item.description }}</p>
+              {% endif %}
               {% if item.speaker %}
                 <p class="program-item__people"><strong>Speaker:</strong> {{ item.speaker }}</p>
               {% endif %}

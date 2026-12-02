@@ -405,6 +405,7 @@ h4 {
   font-weight: 600;
 }
 
+.program-item__description,
 .program-item__people,
 .program-presentation__people,
 .program-session__chair {

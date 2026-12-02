@@ -278,6 +278,10 @@ schedule:
       type: "Closing"
       title: "Closing Remarks"
       speaker: "Workshop organizers"
+    - time: "17:30–20:00"
+      type: "Reception"
+      title: "Workshop reception sponsored by Horizon3"
+      description: "Light food and beverages will be served."
 
 cfp:
   heading: "Call for Papers"
