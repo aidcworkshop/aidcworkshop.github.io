@@ -28,6 +28,10 @@ overview:
 news:
   heading: "News"
   items:
+    - date: "December 2026"
+      icon: "calendar"
+      title: "Workshop reception sponsored by Horizon3"
+      body: "Join us for a reception after the workshop on Monday, December 7, 2026, from 5:30–8:00 PM PST. Light food and beverages will be served."
     - date: "October 2026"
       icon: "microphone"
       title: "Naveen Sunkavally announced as keynote speaker"
